@@ -23,6 +23,9 @@ desktop.ini
 *.swo
 *~
 
+# Books too large for GitHub (>100 MB)
+statquest-illustrated-machine-learning.pdf
+
 # Temp / logs
 *.log
 *.tmp
